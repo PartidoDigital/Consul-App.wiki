@@ -1,0 +1,1 @@
+Wiki de Consul-App, herramienta de decisión y votación del Partido Digital y de MiVoz.
