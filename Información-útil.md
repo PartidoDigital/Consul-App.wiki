@@ -1,0 +1,1 @@
+ - Personalización de Consul (archivo removido en nuevas versiones): https://github.com/consul/consul/blob/d769d1e0c1177a6c8d911405a2ef51e9627bc4c4/CUSTOMIZE_ES.md
